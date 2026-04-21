@@ -16,6 +16,8 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      CAPYBARACLAW_CI: "1"
     steps:
       - name: Checkout capybaraclaw
         uses: actions/checkout@v6
